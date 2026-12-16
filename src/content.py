@@ -4,8 +4,8 @@ Keep claims to what the product and the pilot plan actually commit to. No prices
 logos or invented figures. Screens show the sample school, and the footer says so.
 """
 
-WA = "https://wa.me/966558234014"
-WA_DISPLAY = "+966 55 823 4014"
+WA = "https://wa.me/966543202878"
+WA_DISPLAY = "+966 54 320 2878"
 EMAIL = "info@ahlify.com"
 WORKS = ["iSAMS", "Engage", "OpenApply", "Noor export", "WhatsApp Business Platform"]
 
